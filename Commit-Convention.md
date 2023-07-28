@@ -10,7 +10,7 @@
 <aside>
 💡 `git commit -m` 또는 `GUI`를 이용해서도 가능하지만,
 
-`**git commit`으로 하는 것이 방법을 익히기에 수월할 것으로 보입니다.**
+**`git commit`으로 하는 것이 방법을 익히기에 수월할 것으로 보입니다.**
 
 </aside>
 
@@ -18,7 +18,7 @@
 
 `Commit Message`에 제목과 본문, 바닥글을 작성합니다.
 
-![스크린샷 2023-07-27 224419.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16dc25d1-08f2-4cb8-af46-ce28e4d90bd4/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2023-07-27_224419.png)
+<img width="100%" height="100%" alt="스크린샷 2023-07-27 224419" src="https://github.com/201810902/d1tto/assets/127176650/cf1a031b-3bd7-4b10-aacf-0b2d7cb70e9d">
 
 > *첫 번째 줄에 커밋 메세지의 제목을 작성하고, 한 줄씩 띄우고 본문을 작성합니다.
 바닥글까지 작성할 경우에도 역시, 본문에 한 줄을 띄우고 작성합니다.*
@@ -26,7 +26,7 @@
 
 ## 제목
 
-![스크린샷 2023-07-27 230630.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/19ef4cc5-9c58-4131-aa15-71fcd36f3330/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2023-07-27_230630.png)
+<img width="100%" alt="스크린샷 2023-07-27 230630" src="https://github.com/201810902/d1tto/assets/127176650/8ac91faf-7ae0-4356-a2a4-8e679adbb6ec">
 
 - **주제별 키워드**를 시작으로 제목을 입력합니다.
     - 대괄호`[]`로 키워드를 감쌉니다.
