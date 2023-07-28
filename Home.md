@@ -1,1 +1,12 @@
 Welcome to the d1tto wiki!
+### d1tto의 wiki페이지 입니다.
+
+## members
+
+<html>
+<body>
+<!--StartFragment-->
+
+김다연(조장) | 김경아(스크럼 마스터) | 김태일 | 이준석
+:---: | :---: | :---: | :---:
+<span style="color:red">[github 바로가기](https://github.com/dani-day)</span>|[github 바로가기](https://github.com/201810902)|[github 바로가기](https://github.com/seumomo)|[github 바로가기](https://github.com/ljunseok0514)
