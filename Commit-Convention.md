@@ -5,7 +5,7 @@
 > *커밋 메세지 입력 파일이 열리면 제목과 본문, 바닥글을 입력한 후 커밋합니다.*
 > 
 
-![스크린샷 2023-07-27 224305.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8d3f2a9f-b87f-41b0-8507-3a524e5393f9/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2023-07-27_224305.png)
+<img width="187" alt="스크린샷 2023-07-27 224305" src="https://github.com/201810902/d1tto/assets/127176650/0e545f33-a7a3-4553-b154-060780eaa49b">
 
 <aside>
 💡 `git commit -m` 또는 `GUI`를 이용해서도 가능하지만,
