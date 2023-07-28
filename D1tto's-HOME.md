@@ -1,6 +1,6 @@
 ## d1tto의 wiki페이지 입니다.
 
-## 구성원
+## members
 
 <html>
 <body>
