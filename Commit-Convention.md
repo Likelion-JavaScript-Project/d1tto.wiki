@@ -30,7 +30,9 @@
 <img width="100%" height="100%" alt="스크린샷 2023-07-27 224419" src="https://github.com/201810902/d1tto/assets/127176650/cf1a031b-3bd7-4b10-aacf-0b2d7cb70e9d">
 
 > *첫 번째 줄에 커밋 메세지의 제목을 작성하고, 한 줄씩 띄우고 본문을 작성합니다.<br>바닥글까지 작성할 경우에도 역시, 본문에 한 줄을 띄우고 작성합니다.*
-> 
+- 직전의 `Commit Message`를 수정하고 싶은 경우
+    
+    `git commit --amend` 명령어를 입력하면 다시 `commit` 창이 열리게 됩니다.
 
 ## 제목
 
