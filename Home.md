@@ -1,5 +1,4 @@
-Welcome to the d1tto wiki!
-### d1tto의 wiki페이지 입니다.
+### Welcome to the d1tto wiki!
 
 ## members
 
