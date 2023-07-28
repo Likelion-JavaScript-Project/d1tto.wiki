@@ -1,4 +1,4 @@
-### Welcome to the d1tto wiki!
+Welcome to the d1tto wiki!
 
 ## members
 
