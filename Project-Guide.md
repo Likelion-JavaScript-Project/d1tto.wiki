@@ -16,7 +16,7 @@
 <br>
 
 + **`tailwind css`에서 없는 속성 값 주기**
-> `value`를 넣는 자리에 `[ ]` 안에 `value`를 넣으면 됩니다.
+> `value`를 넣는 자리에 `[ ]` 안에 `value`를 넣으면 됩니다.<br>
 > `text-[원하는px]`  // font size 예시
 
 <br>
