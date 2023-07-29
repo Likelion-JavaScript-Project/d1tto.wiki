@@ -15,6 +15,11 @@
 
 <br>
 
++ **`tailwind css`에서 없는 속성 값 주기
+> `text-[원하는px]`  // font size 예시
+
+<br>
+
 + **`tailwind.config.js`에 있는 `extend` 사용하기**
 > `colors` => `-text--lion-black`
 
