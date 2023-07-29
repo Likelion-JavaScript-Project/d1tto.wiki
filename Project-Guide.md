@@ -15,7 +15,7 @@
 
 <br>
 
-+ **`tailwind css`에서 없는 속성 값 주기
++ **`tailwind css`에서 없는 속성 값 주기**
 > `text-[원하는px]`  // font size 예시
 
 <br>
