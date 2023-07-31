@@ -1,4 +1,6 @@
 안녕하세요! d1tto의 wiki 페이지입니다!
+![header](https://capsule-render.vercel.app/api?type=slice&text=d1tto)
+
 > [Coding Convention - HTML / CSS](https://github.com/likelion-javasript-project/d1tto/wiki/Coding-Convention-%E2%80%90-HTML---CSS)<br>
 > [Coding Convention - JavaScript](https://github.com/likelion-javasript-project/d1tto/wiki/Coding-Convention-%E2%80%90-JavaScript)<br>
 > [Commit Convention](https://github.com/likelion-javasript-project/d1tto/wiki/Commit-Convention)<br>
