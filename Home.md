@@ -12,5 +12,7 @@
 <body>
 <!--StartFragment-->
 
+
+
 [김다연(조장)](https://github.com/dani-day) | [김경아(스크럼 마스터)](https://github.com/201810902) | [김태일](https://github.com/seumomo) | [이준석](https://github.com/ljunseok0514)
 :---: | :---: | :---: | :---:
