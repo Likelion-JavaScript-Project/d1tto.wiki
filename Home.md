@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&text=d1tto&fontColor=ffffff)
+![header](https://capsule-render.vercel.app/api?type=waving&text=d1tto&fontColor=ffffff&color=auto)
 
 ### 안녕하세요! d1tto의 wiki 페이지입니다!
 > [Coding Convention - HTML / CSS](https://github.com/likelion-javasript-project/d1tto/wiki/Coding-Convention-%E2%80%90-HTML---CSS)<br>
